@@ -1,5 +1,9 @@
-``<center><img src="https://www.usoft.com/static/prod/images/USoft-logo.png"></center>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Welcome to USoft's Off-The-Shelf Models and Components!</b>
+<center><img src="https://www.usoft.com/static/prod/images/USoft-logo.png"></center>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+
+***
+
+<b>Welcome to USoft's Off-The-Shelf Models and Components!</b>
 
 ## Introduction
 
