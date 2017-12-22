@@ -15,7 +15,6 @@ All datamodels and components in this GITHUB are Teamwork XML exports. Teamwork 
 ## Contributing
 
 We encourage you to contribute to this GITHUB!
-
 To start contributing: fork this repository, add your models/components, and send us a pull-request. After reviewing your request we will add the models/components to this GITHUB.
 Before adding datamodels and components, please read and follow the following guidelines:
 
