@@ -26,6 +26,10 @@ Before adding datamodels and components, please read and follow the following gu
 * Put each model/component (or groups of, if they form 1 definition together) in their own export file and put them in a separate folder. Give the folder the same name as the export file
 * Accompany the export file with an XML file with the extension 'lbl' (label). In that file, give a clear description of your model/component and specify the type (JAVA Component, DataModel, etc.). You can take a look at one of the existing models/components on how the file should look like.
 
+## Exceptions
+
+There are three components in the repository, BIRT, JDBCTABLE and LDAP, for which the source of the component is not in this github. These components are included in the USoft product set and are automatically installed when installing USoft. In this GITHUB repository you can find the RDMI definitions for these components. For these three components you can find documentation in the [online USoft help](https://developer.usoft.com). 
+
 ## Using the models and components in 9.0
 
 The definition of the models and components in this GITHUB are to be used in USoft Developer version 9.1 or higher.<BR/>
