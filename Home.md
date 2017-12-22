@@ -1,4 +1,4 @@
-<img src="https://www.usoft.com/static/prod/images/USoft-logo.png" style="vertical-align: middle;margin-top: -30px;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b style="font-size: large;">Welcome to USoft's Off-The-Shelf Models and Components!</b>
+<img src="https://www.usoft.com/static/prod/images/USoft-logo.png">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b style="font-size: large;">Welcome to USoft's Off-The-Shelf Models and Components!</b>
 
 ## Introduction
 
