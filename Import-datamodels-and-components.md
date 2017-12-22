@@ -1,0 +1,3 @@
+All datamodels and components in this GITHUB are Teamwork XML exports. Teamwork object shopping can be used to import a model or component into your repository.
+For easy of use, there is a dialog in USoft Definer which can be used to browse this GITHUB and import a model or component with a single click into your repository. In the definer, from the "TEAMWORK->Object Shopping" menu, select "Import Off The Shelf". A dialog will open and will start reading the information in this GITHUB. Select one or more rows and press the import button to add the selected definitions to your repository.
+Each datamodel/component contains a description for what it is for, how to use, and what needs to be done to start using it (like adding a constructor-sql, checking constraints, etc).
