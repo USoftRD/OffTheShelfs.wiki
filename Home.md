@@ -1,5 +1,5 @@
 Welcome to USoft's Off-The-Shelf Models and Components!
-<div>hup</div>
+
 ## Introduction
 
 This GITHUB contains datamodels and components which can be used in [USoft Developer 9.1](https://www.usoft.com/technology) or higher. All you need to do to use them is to import their definitions into USoft's repository.
