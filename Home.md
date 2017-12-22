@@ -28,7 +28,7 @@ Before adding datamodels and components, please read and follow the following gu
 
 ## Exceptions
 
-There are three components in the repository, BIRT, JDBCTABLE and LDAP, for which the source of the component is not in this github. These components are included in the USoft product set and are automatically installed when installing USoft. In this GITHUB repository you can find the RDMI definitions for these components. For these three components you can find documentation in the [online USoft help](https://developer.usoft.com). 
+There are three components in the repository, BIRT, JDBCTABLE and LDAP, for which the source of the component is not in this github. These components are included in the USoft product set and are automatically installed when installing USoft. In this GITHUB repository you can find the RDMI definitions for these components. For the BIRT component you can find additional documentation in the [online USoft help](https://developer.usoft.com). 
 
 ## Using the models and components in 9.0
 
