@@ -24,3 +24,7 @@ Before adding datamodels and components, please read and follow the following gu
 * Put each model/component (or groups of, if they form 1 definition together) in their own export file and put them in a separate folder. Give the folder the same name as the export file
 * Accompany the export file with an XML file with the extension 'lbl' (label). In that file, give a clear description of your model/component and specify the type (JAVA Component, DataModel, etc.). You can take a look at one of the existing models/components on how the file should look like.
 
+## Using the models and components in 9.0
+
+The definition of the models and components in this GITHUB are to be used in USoft Developer version 9.1 or higher.<BR/>
+However, since the definitions are in teamwork xml files, they often can be used in 9.0 as well. In 9.0, there is no dialog yet for direct communication with this GITHUB repository but you can get a teamwork XML export from this GITHUB repository, download it, and import it in a USoft 9.0 repository. Most of the definitions are compatible with 9.0 but there are some new columns and tables in 9.1. This means you will have to edit the XMl export file manually before you can import it into 9.0.
