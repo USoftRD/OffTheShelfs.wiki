@@ -1,4 +1,4 @@
-![](https://www.usoft.com/static/prod/images/USoft-logo.png) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Welcome to USoft's Off-The-Shelf Models and Components!</b>
+![](https://www.usoft.com/static/prod/images/USoft-logo.png) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>Welcome to USoft's Off-The-Shelf Models and Components!</b>
 
 ## Introduction
 
