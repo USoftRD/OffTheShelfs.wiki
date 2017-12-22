@@ -1,6 +1,6 @@
 Welcome to USoft's Off-The-Shelfs Models and Components!
 
-# Introduction
+## Introduction
 
 This GITHUB contains datamodels and components which can be used in USoft Developer 9.1 or higher. All you need to do to use them is to import their definitions into USoft's repository.
 
