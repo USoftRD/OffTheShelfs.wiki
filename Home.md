@@ -19,7 +19,7 @@ To start contributing: fork this repository, add your models/components, and sen
 
 Before adding datamodels and components, please read and follow the following guidelines:
 * Provide a unique name for each model/component
-* Use the prefix 'OTS' (OffTheShelf) in alle objects in your model (tables, domains, components) in order to avoid nameclashing as much as possible when importing into an existing repository.
+* Use the prefix 'OTS' (OffTheShelf) in all objects in your model (tables, domains, components) in order to avoid nameclashing as much as possible when importing into an existing repository.
 * Use teamwork-export to create the export file
 * Put each model/component (or groups of, if they form 1 definition together) in their own export file and put them in a separate folder. Give the folder the same name as the export file
 * Accompany the export file with an XML file with the extension 'lbl' (label). In that file, give a clear description of your model/component and specify the type (JAVA Component, DataModel, etc.). You can take a look at one of the existing models/components on how the file should look like.
