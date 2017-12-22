@@ -2,9 +2,9 @@ Welcome to USoft's Off-The-Shelf Models and Components!
 
 ## Introduction
 
-This GITHUB contains datamodels and components which can be used in USoft Developer 9.1 or higher. All you need to do to use them is to import their definitions into USoft's repository.
+This GITHUB contains datamodels and components which can be used in [USoft Developer 9.1](https://www.usoft.com/technology) or higher. All you need to do to use them is to import their definitions into USoft's repository.
 
-IMPORTANT:
+_IMPORTANT_:
 
 The Off the Shelf datamodels and components in this GITHUB are delivered on an "as is" basis: the impact of their use in applications, e.g. the need for managing versions and making patches, is not part of standard maintenance agreements. You are free to use and alter the models and components as you wish.
 
@@ -14,7 +14,7 @@ All datamodels and components in this GITHUB are Teamwork XML exports. Teamwork 
 
 ## Contributing
 
-We encourage you to contribute to this GITHUB!
+We encourage you to contribute to this GITHUB!<br>
 To start contributing: fork this repository, add your models/components, and send us a pull-request. After reviewing your request we will add the models/components to this GITHUB.
 Before adding datamodels and components, please read and follow the following guidelines:
 
